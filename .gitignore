@@ -1,0 +1,7 @@
+data/viton/
+data/custom/
+results/
+mediapipe_converter/models/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
