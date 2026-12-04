@@ -16,6 +16,7 @@ from tryon.debug import draw_points
 from tryon.fit import neckline_curve
 from tryon.landmarks import RATIOS
 from tryon.pipeline import try_on
+from tryon.stages import STAGES, render_stage
 
 SLIDERS = {
     "shoulder_out": (-0.2, 0.5, 0.01, "× shoulder width, outward from the shoulder joint"),
@@ -31,6 +32,14 @@ SLIDERS = {
     "long_sleeve_half_width": (0.02, 0.25, 0.01, "long sleeves: half cuff width × shoulder width"),
 }
 GROUP_CHOICES = list(GROUPS) + ["all"]
+COMPONENT_KEYS = {
+    "Outline fit": "fit_outline",
+    "Neck opening cut": "neck_cut",
+    "Occlusion (hair, face, neck, arms in front)": "occlusion",
+    "Trim to the person's shirt region": "trim",
+    "Edge feathering": "feather",
+}
+COMPONENTS = list(COMPONENT_KEYS)
 DEV_ANNOTATIONS = "results/dev_annotations"
 
 
@@ -101,6 +110,28 @@ def build(args):
 
     def reset_ratios():
         return [RATIOS[k] for k in ratio_keys]
+
+    def ablate(person_name, cloth_name, ann_dir, sigma, enabled, stage_name, *ratio_values):
+        if not person_name or not cloth_name:
+            return None, None, None, "Pick a person and an annotated shirt in the **Try on** tab."
+        ratios = dict(zip(ratio_keys, ratio_values))
+        settings = {key: label in enabled for label, key in COMPONENT_KEYS.items()}
+        try:
+            person = load_person(root, person_name)
+            garment = load_garment(cloth_root, cloth_name, ann_dir)
+            ablated = try_on(person, garment, ratios, sigma if settings["feather"] else 0.0,
+                             settings["fit_outline"], settings["neck_cut"], settings["occlusion"], settings["trim"])
+            full = try_on(person, garment, ratios, sigma)
+            img, note = render_stage(stage_name, person, garment, ablated, settings)
+        except (ValueError, FileNotFoundError) as e:
+            return None, None, None, f"**Error:** {e}"
+        off = [label for label in COMPONENTS if label not in enabled]
+        status = (
+            f"**{person_name}** wearing **{cloth_name}**\n\n"
+            f"**Switched off:** {', '.join(off) if off else 'nothing (full pipeline)'}\n\n"
+            f"**Pipeline:** {ablated.note}.\n\n**{stage_name}:** {note}"
+        )
+        return rgb(img), rgb(ablated.output), rgb(full.output), status
 
     def annotation_view(cloth_name, points, sleeve):
         if not cloth_name:
@@ -196,6 +227,23 @@ def build(args):
                         clothes = gr.Image(label="Shirt", type="numpy", interactive=False)
                         output = gr.Image(label="Try-on", type="numpy", interactive=False)
 
+        with gr.Tab("Ablation") as ablation_tab:
+            gr.Markdown(
+                "Uses the person, shirt, feather and ratio settings from the **Try on** tab. "
+                "Untick a component to switch it off, and pick a stage to see that step's intermediate result."
+            )
+            with gr.Row():
+                with gr.Column(scale=1, min_width=320):
+                    components = gr.CheckboxGroup(COMPONENTS, value=COMPONENTS, label="Pipeline components")
+                    stage = gr.Dropdown(list(STAGES), value=first(list(STAGES)), label="Stage to view")
+                    ablate_btn = gr.Button("Update", variant="primary")
+                    ablate_status = gr.Markdown()
+                with gr.Column(scale=3):
+                    with gr.Row():
+                        stage_img = gr.Image(label="Selected stage", type="numpy", interactive=False)
+                        ablated_out = gr.Image(label="Output (these components)", type="numpy", interactive=False)
+                        full_out = gr.Image(label="Output (full pipeline)", type="numpy", interactive=False)
+
         with gr.Tab("Annotate"):
             gr.Markdown(
                 f"Click the {len(GARMENT_LANDMARKS)} landmarks in order. **r** means the wearer's right, which is on the **image's left**. "
@@ -237,6 +285,13 @@ def build(args):
         reset_btn.click(reset_ratios, None, sliders).then(run, run_inputs, run_outputs)
         group.change(refresh_lists, [group, ann_dir], [person, cloth])
         ann_dir.change(refresh_cloths, [group, ann_dir], [cloth])
+
+        ablate_inputs = [person, cloth, ann_dir, sigma, components, stage] + sliders
+        ablate_outputs = [stage_img, ablated_out, full_out, ablate_status]
+        ablate_btn.click(ablate, ablate_inputs, ablate_outputs)
+        stage.change(ablate, ablate_inputs, ablate_outputs)
+        components.change(ablate, ablate_inputs, ablate_outputs)
+        ablation_tab.select(ablate, ablate_inputs, ablate_outputs)
 
         ann_cloth.change(load_annotation, [ann_cloth], [points_state, ann_sleeve, ann_img, ann_msg])
         ann_sleeve.change(redraw, [ann_cloth, points_state, ann_sleeve], [ann_img, ann_msg])

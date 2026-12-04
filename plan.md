@@ -100,6 +100,7 @@ MediaPipe gets its own environment because it pins its own versions of NumPy and
 │   ├── pipeline.py             try_on(person, garment), shared by the run scripts and the app
 │   ├── candidates.py           sleeve-type groups and the arms-at-sides filter
 │   ├── annotation.py           landmark hints shown while annotating
+│   ├── stages.py               renders each intermediate stage for the app's Ablation tab
 │   └── debug.py                drawing helpers for debug panels
 ├── tests/
 │   └── test_warp.py            identity warp, affine match, flip detection, target sanity
@@ -109,7 +110,7 @@ MediaPipe gets its own environment because it pins its own versions of NumPy and
 │   ├── annotate_garment.py
 │   ├── run_tryon.py
 │   ├── run_grid.py
-│   └── app.py                  local Gradio front end: try-on with live ratio sliders, browser annotation, contact sheets
+│   └── app.py                  local Gradio front end: try-on with live ratio sliders, ablation (component switches + stage viewer), browser annotation, contact sheets
 ├── mediapipe_converter/
 │   ├── README.md
 │   ├── requirements.txt
