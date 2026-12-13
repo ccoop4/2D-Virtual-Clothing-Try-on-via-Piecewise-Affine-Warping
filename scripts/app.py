@@ -10,6 +10,11 @@ import gradio as gr
 import numpy as np
 
 from tryon.annotation import hint
+
+if __package__:
+    from .pose_ui import add_pose_tab
+else:
+    from pose_ui import add_pose_tab
 from tryon.candidates import GROUPS, compute_stats, group_members
 from tryon.data import GARMENT_LANDMARKS, annotation_path, load_garment, load_person, read_image, write_annotation
 from tryon.debug import draw_points
@@ -94,15 +99,18 @@ def build(args):
         cloths = annotated_cloths(ann_dir, group)
         return gr.update(choices=cloths, value=first(cloths))
 
-    def run(person_name, cloth_name, ann_dir, fit_outline, sigma, *ratio_values):
+    def run(person_name, cloth_name, ann_dir, fit_outline, sigma, cleanup, *ratio_values):
         ratios = dict(zip(ratio_keys, ratio_values))
         ratios_text = json.dumps(ratios, indent=2)
-        if not person_name or not cloth_name:
-            return None, None, None, "Pick a person and an annotated shirt.", ratios_text
+        if not person_name:
+            return None, None, None, "Pick a person.", ratios_text
         try:
+            if not cloth_name:
+                preview = read_image(root / "image" / f"{person_name}.jpg")
+                return rgb(preview), None, None, "Select a shirt. If the list is empty, choose **all** sleeves or save a shirt in **Annotate**.", ratios_text
             person = load_person(root, person_name)
             garment = load_garment(cloth_root, cloth_name, ann_dir)
-            result = try_on(person, garment, ratios, sigma, fit_outline)
+            result = try_on(person, garment, ratios, sigma, fit_outline, cleanup=cleanup)
         except (ValueError, FileNotFoundError) as e:
             return None, None, None, f"**Error:** {e}", ratios_text
         status = f"**{person_name}** wearing **{cloth_name}** ({garment.sleeve} sleeve): {result.note}."
@@ -212,6 +220,7 @@ def build(args):
                     run_btn = gr.Button("Run", variant="primary")
                     fit_outline = gr.Checkbox(value=True, label="Fit to the person's shirt outline",
                                               info="Off = place the shirt from body keypoints only")
+                    cleanup = gr.Checkbox(value=False, label="Fill original shirt gaps up to 6 px")
                     sigma = gr.Slider(0, 8, value=2.0, step=0.5, label="Edge feather (sigma, px)")
                     with gr.Accordion("Target ratios", open=False):
                         sliders = []
@@ -226,6 +235,16 @@ def build(args):
                         original = gr.Image(label="Original", type="numpy", interactive=False)
                         clothes = gr.Image(label="Shirt", type="numpy", interactive=False)
                         output = gr.Image(label="Try-on", type="numpy", interactive=False)
+
+        add_pose_tab(root, cloth_root, stats, ann_dir, default_ann, annotated_cloths)
+
+        # Optional independent photo evaluation
+        if os.getenv("TRYON_INDEPENDENT", "1") != "0":
+            if __package__:
+                from .independent_photos import add_tab
+            else:
+                from independent_photos import add_tab
+            add_tab(cloth_root, default_ann, annotated_cloths)
 
         with gr.Tab("Ablation") as ablation_tab:
             gr.Markdown(
@@ -273,11 +292,12 @@ def build(args):
                 else:
                     gr.Markdown(f"`{sheet}` not found. Run `python scripts/pick_candidates.py`.")
 
-        run_inputs = [person, cloth, ann_dir, fit_outline, sigma] + sliders
+        run_inputs = [person, cloth, ann_dir, fit_outline, sigma, cleanup] + sliders
         run_outputs = [original, clothes, output, status, ratios_out]
         run_btn.click(run, run_inputs, run_outputs)
         person.change(run, run_inputs, run_outputs)
         cloth.change(run, run_inputs, run_outputs)
+        cleanup.change(run, run_inputs, run_outputs)
         fit_outline.change(run, run_inputs, run_outputs)
         sigma.release(run, run_inputs, run_outputs)
         for s in sliders:

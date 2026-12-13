@@ -42,4 +42,4 @@ Each folder has 2,032 files. `data/viton/` is gitignored.
 
 ## Garment annotations
 
-`data/annotations/<cloth_name>.json` holds the 12 hand-clicked garment landmarks for each shirt. These files are committed.
+`data/annotations/<cloth_name>.json` holds the 13 manually estimated garment landmarks for each shirt. Include these files when submitting the project.

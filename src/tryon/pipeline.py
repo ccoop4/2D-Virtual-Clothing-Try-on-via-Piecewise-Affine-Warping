@@ -3,8 +3,8 @@ from dataclasses import dataclass
 import cv2
 import numpy as np
 
-from .composite import OCCLUDERS, composite
-from .data import GARMENT_LANDMARKS
+from .composite import OCCLUDERS, composite, fill_edge_gaps
+from .data import GARMENT_LANDMARKS, UPPER_CLOTHES
 from .fit import cut_neck_opening, fit_to_outline
 from .landmarks import body_targets
 from .warp import (add_corners, flipped_first, flipped_triangles, piecewise_affine_warp, triangles_centered_in_mask,
@@ -34,7 +34,7 @@ class TryOnResult:
     person_mask: np.ndarray = None
 
 
-def try_on(person, garment, ratios=None, sigma=2.0, fit_outline=True, neck_cut=True, occlusion=True, trim=True):
+def try_on(person, garment, ratios=None, sigma=2.0, fit_outline=True, neck_cut=True, occlusion=True, trim=True, cleanup=False):
     h, w = person.image.shape[:2]
     gh, gw = garment.image.shape[:2]
     targets = body_targets(person.keypoints, garment.landmarks, garment.sleeve, ratios)
@@ -62,6 +62,9 @@ def try_on(person, garment, ratios=None, sigma=2.0, fit_outline=True, neck_cut=T
         kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * CLIP_MARGIN + 1, 2 * CLIP_MARGIN + 1))
         trim_region = cv2.dilate(fit.person_mask.astype(np.uint8), kernel).astype(bool)
         mask = raw_mask * trim_region
+
+    if cleanup:
+        cloth, mask = fill_edge_gaps(cloth, mask, person.parse == UPPER_CLOTHES)
 
     occluders = OCCLUDERS if occlusion else ()
     output, alpha = composite(person.image, cloth, mask, person.parse, sigma, occluders)

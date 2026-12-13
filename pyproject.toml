@@ -9,13 +9,15 @@ requires-python = ">=3.10"
 dependencies = [
     "numpy",
     "scipy",
-    "opencv-python",
+    "opencv-contrib-python",
     "pillow",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest"]
 ui = ["gradio"]
+pose = ["mediapipe==1.4.0"]
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["src", "."]
+include = ["tryon", "mediapipe_converter"]
