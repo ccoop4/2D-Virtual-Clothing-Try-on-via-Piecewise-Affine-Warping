@@ -1,1 +1,1 @@
--e .
+-e .[ui,pose,dev]
