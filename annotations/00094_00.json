@@ -1,0 +1,93 @@
+{
+  "sleeve": "long",
+  "image_size": [
+    768,
+    1024
+  ],
+  "points": {
+    "right_neck": [
+      282,
+      106
+    ],
+    "neck_center": [
+      378,
+      124
+    ],
+    "left_neck": [
+      472,
+      104
+    ],
+    "right_shoulder": [
+      162,
+      174
+    ],
+    "left_shoulder": [
+      600,
+      180
+    ],
+    "right_armpit": [
+      210,
+      354
+    ],
+    "left_armpit": [
+      542,
+      356
+    ],
+    "right_hem": [
+      180,
+      846
+    ],
+    "left_hem": [
+      578,
+      846
+    ],
+    "torso_center": [
+      376,
+      490
+    ],
+    "right_cuff_outer": [
+      80,
+      928
+    ],
+    "right_cuff_inner": [
+      156,
+      928
+    ],
+    "left_cuff_outer": [
+      692,
+      914
+    ],
+    "left_cuff_inner": [
+      612,
+      914
+    ],
+    "right_elbow_outer": [
+      82,
+      582
+    ],
+    "right_elbow_inner": [
+      176,
+      582
+    ],
+    "right_elbow_center": [
+      129,
+      582
+    ],
+    "left_elbow_outer": [
+      670,
+      580
+    ],
+    "left_elbow_inner": [
+      582,
+      580
+    ],
+    "left_elbow_center": [
+      626,
+      580
+    ],
+    "hem_center": [
+      379.0,
+      846.0
+    ]
+  }
+}

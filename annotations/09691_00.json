@@ -1,0 +1,95 @@
+{
+  "sleeve": "short",
+  "image_size": [
+    768,
+    1024
+  ],
+  "points": {
+    "right_neck": [
+      256,
+      130
+    ],
+    "neck_center": [
+      378,
+      201
+    ],
+    "left_neck": [
+      484,
+      130
+    ],
+    "right_shoulder": [
+      134,
+      188
+    ],
+    "left_shoulder": [
+      622,
+      184
+    ],
+    "right_armpit": [
+      204,
+      392
+    ],
+    "left_armpit": [
+      562,
+      392
+    ],
+    "right_hem": [
+      178,
+      894
+    ],
+    "left_hem": [
+      590,
+      894
+    ],
+    "torso_center": [
+      370,
+      500
+    ],
+    "right_cuff_outer": [
+      72,
+      380
+    ],
+    "right_cuff_inner": [
+      184,
+      426
+    ],
+    "left_cuff_outer": [
+      696,
+      378
+    ],
+    "left_cuff_inner": [
+      592,
+      428
+    ]
+  },
+  "front_neckline": [
+    [
+      256,
+      130
+    ],
+    [
+      280,
+      169
+    ],
+    [
+      320,
+      192
+    ],
+    [
+      378,
+      201
+    ],
+    [
+      432,
+      186
+    ],
+    [
+      464,
+      161
+    ],
+    [
+      484,
+      130
+    ]
+  ]
+}

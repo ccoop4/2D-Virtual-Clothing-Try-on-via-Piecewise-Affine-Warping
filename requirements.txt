@@ -1,0 +1,6 @@
+numpy
+opencv-contrib-python
+Pillow
+scipy
+matplotlib
+scikit-image

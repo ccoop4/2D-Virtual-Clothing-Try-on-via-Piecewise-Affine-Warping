@@ -1,0 +1,24 @@
+# Long-sleeve reconstruction
+05006_00.jpg 05006_00.jpg
+# Short-sleeve reconstruction and transfer
+12562_00.jpg 12562_00.jpg
+12562_00.jpg 14651_00.jpg
+# Additional long-sleeve reconstructions
+00094_00.jpg 00094_00.jpg
+01936_00.jpg 01936_00.jpg
+# Additional short-sleeve reconstructions and transfers
+07342_00.jpg 07342_00.jpg
+09691_00.jpg 09691_00.jpg
+14651_00.jpg 14651_00.jpg
+12562_00.jpg 07342_00.jpg
+09691_00.jpg 14651_00.jpg
+14651_00.jpg 09691_00.jpg
+# Short-to-short transfers with a different catalog garment
+12562_00.jpg 08239_00.jpg
+12562_00.jpg 03073_00.jpg
+07342_00.jpg 08239_00.jpg
+07342_00.jpg 09691_00.jpg
+09691_00.jpg 03073_00.jpg
+09691_00.jpg 07342_00.jpg
+14651_00.jpg 08239_00.jpg
+14651_00.jpg 03073_00.jpg

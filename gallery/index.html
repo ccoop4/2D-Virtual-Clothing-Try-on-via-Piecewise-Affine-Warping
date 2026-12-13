@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try-on Gallery</title>
+  <link rel="stylesheet" href="/gallery.css">
+  <script src="/gallery.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="rail">
+      <header class="brand"><span class="brand-mark" aria-hidden="true">T</span><span>Virtual Try-on</span></header>
+      <div class="rail-heading"><h2>Results</h2><button id="refresh" type="button">Refresh</button></div>
+      <nav id="pairs" aria-label="Person and garment pairs"></nav>
+      <label id="all-pairs-toggle" class="all-pairs" hidden>
+        <input id="show-all" type="checkbox"> Show all saved pairs
+      </label>
+    </aside>
+    <main>
+      <p id="status" role="status">Loading saved results…</p>
+      <section id="content" hidden>
+        <header class="page-heading">
+          <div><p id="pair-id" class="eyebrow"></p><h1 id="title">Try-on comparison</h1></div>
+          <div class="controls">
+            <label>Method<select id="variant"></select></label>
+            <label>Output<select id="view"></select></label>
+          </div>
+        </header>
+        <div id="images" class="image-grid"></div>
+        <p id="preview-note" class="note" hidden>This preview fits the catalog texture to the original shirt silhouette. The metrics below describe the regular composite.</p>
+        <section id="details" aria-label="Method details">
+          <div id="settings" class="settings"></div>
+          <dl id="metrics" class="metrics"></dl>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

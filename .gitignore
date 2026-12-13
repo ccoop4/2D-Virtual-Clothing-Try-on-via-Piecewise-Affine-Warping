@@ -1,0 +1,6 @@
+/archive-2/
+/results/
+/.venv/
+/models/
+__pycache__/
+.ipynb_checkpoints/
