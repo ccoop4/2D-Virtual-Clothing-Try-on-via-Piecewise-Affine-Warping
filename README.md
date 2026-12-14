@@ -75,6 +75,4 @@ The scripts write `results/benchmark.csv`, `results/mediapipe.csv` and `results/
 
 ## Acknowledgment
 
-We used OpenAI’s ChatGPT and Anthropic's Claude models to assist with algorithm development, code implementation, debugging, garment annotation, MediaPipe integration, experimental evaluation, documentation and report preparation, in line with course policies.
-
-"You may use ChatGPT and code assistants to complete your projects, acknowledging them as you would StackOverflow and other sources. You may not use AI assistants or services in exams."
+We used OpenAI’s Codex and Anthropic's Claude models to assist with algorithm development, code implementation, debugging, garment annotation, MediaPipe integration, experimental evaluation, documentation and report preparation, in line with course policies.
