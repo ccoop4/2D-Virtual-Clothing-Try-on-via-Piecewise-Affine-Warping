@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tryon"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "opencv-contrib-python",
+    "pillow",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+ui = ["gradio"]
+pose = ["mediapipe==1.4.0"]
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["tryon", "mediapipe_converter"]

@@ -1,0 +1,451 @@
+group,person,shirt,method,iou,uncovered,occluded_pixels,fit,note
+short,00013_00,00017_00,global,0.680483,0.07106,363,,
+short,00013_00,00017_00,piecewise,0.655556,0.08293,279,0,keypoint targets only
+short,00013_00,00017_00,adaptive,0.773757,0.017379,375,1,fitted to the person's shirt outline
+short,00121_00,00017_00,global,0.792719,0.062745,539,,
+short,00121_00,00017_00,piecewise,0.766306,0.066659,339,0,keypoint targets only
+short,00121_00,00017_00,adaptive,0.90576,0.01703,208,1,fitted to the person's shirt outline
+short,00278_00,00055_00,global,0.663173,0.097773,2446,,
+short,00278_00,00055_00,piecewise,0.681341,0.083116,2198,0,keypoint targets only
+short,00278_00,00055_00,adaptive,0.78512,0.024765,2168,1,fitted to the person's shirt outline
+short,00502_00,00057_00,global,0.860301,0.045713,7171,,
+short,00502_00,00057_00,piecewise,0.828026,0.046749,8775,0,keypoint targets only
+short,00502_00,00057_00,adaptive,0.933923,0.038209,6038,1,fitted to the person's shirt outline
+short,00620_00,00067_00,global,0.74776,0.06063,1691,,
+short,00620_00,00067_00,piecewise,0.751152,0.049966,1484,0,keypoint targets only
+short,00620_00,00067_00,adaptive,0.858821,0.02835,764,1,fitted to the person's shirt outline
+short,00961_00,00071_00,global,0.682946,0.076505,470,,
+short,00961_00,00071_00,piecewise,0.704448,0.06026,136,0,keypoint targets only
+short,00961_00,00071_00,adaptive,0.826453,0.036971,454,1,fitted to the person's shirt outline
+short,01066_00,00121_00,global,0.783054,0.042784,328,,
+short,01066_00,00121_00,piecewise,0.694831,0.086229,223,0,keypoint targets only
+short,01066_00,00121_00,adaptive,0.799929,0.021792,272,1,fitted to the person's shirt outline
+short,01352_00,00126_00,global,0.796923,0.186753,243,,
+short,01352_00,00126_00,piecewise,0.772191,0.191569,159,0,keypoint targets only
+short,01352_00,00126_00,adaptive,0.918408,0.073069,370,1,fitted to the person's shirt outline
+short,01470_00,00127_00,global,0.698429,0.122748,333,,
+short,01470_00,00127_00,piecewise,0.699654,0.125081,205,0,keypoint targets only
+short,01470_00,00127_00,adaptive,0.821414,0.022295,711,1,fitted to the person's shirt outline
+short,01827_00,00176_00,global,0.718304,0.079724,566,,
+short,01827_00,00176_00,piecewise,0.701187,0.07691,512,0,keypoint targets only
+short,01827_00,00176_00,adaptive,0.817246,0.034389,318,1,fitted to the person's shirt outline
+short,01994_00,00190_00,global,0.695642,0.104248,314,,
+short,01994_00,00190_00,piecewise,0.659618,0.118006,345,0,keypoint targets only
+short,01994_00,00190_00,adaptive,0.760602,0.085578,138,1,fitted to the person's shirt outline
+short,02180_00,00259_00,global,0.797573,0.102,1840,,
+short,02180_00,00259_00,piecewise,0.788835,0.104335,2166,0,keypoint targets only
+short,02180_00,00259_00,adaptive,0.788835,0.104335,2166,0,outline fit failed (landmarks out of order along the garment outline); used keypoint targets
+short,02311_00,00260_00,global,0.626647,0.098378,1048,,
+short,02311_00,00260_00,piecewise,0.660825,0.080809,1365,0,keypoint targets only
+short,02311_00,00260_00,adaptive,0.741788,0.022617,1064,1,fitted to the person's shirt outline
+short,02463_00,00440_00,global,0.662211,0.10955,103,,
+short,02463_00,00440_00,piecewise,0.683352,0.101177,15,0,keypoint targets only
+short,02463_00,00440_00,adaptive,0.804747,0.018939,140,1,fitted to the person's shirt outline
+short,02763_00,00502_00,global,0.7255,0.061204,3679,,
+short,02763_00,00502_00,piecewise,0.704283,0.07285,2877,0,keypoint targets only
+short,02763_00,00502_00,adaptive,0.836115,0.032686,1689,1,fitted to the person's shirt outline
+short,02941_00,00509_00,global,0.63948,0.076701,63,,
+short,02941_00,00509_00,piecewise,0.673489,0.058974,190,0,keypoint targets only
+short,02941_00,00509_00,adaptive,0.752691,0.046646,308,1,fitted to the person's shirt outline
+short,03148_00,00579_00,global,0.799445,0.0876,473,,
+short,03148_00,00579_00,piecewise,0.772411,0.106431,499,0,keypoint targets only
+short,03148_00,00579_00,adaptive,0.957625,0.025304,828,1,fitted to the person's shirt outline
+short,03393_00,00620_00,global,0.850001,0.050969,624,,
+short,03393_00,00620_00,piecewise,0.84262,0.054923,626,0,keypoint targets only
+short,03393_00,00620_00,adaptive,0.916476,0.082237,179,1,fitted to the person's shirt outline
+short,03696_00,00641_00,global,0.604521,0.193272,508,,
+short,03696_00,00641_00,piecewise,0.624831,0.176406,223,0,keypoint targets only
+short,03696_00,00641_00,adaptive,0.808365,0.022481,942,1,fitted to the person's shirt outline
+short,03935_00,00814_00,global,0.736907,0.074853,1409,,
+short,03935_00,00814_00,piecewise,0.739272,0.073656,1355,0,keypoint targets only
+short,03935_00,00814_00,adaptive,0.867433,0.015443,905,1,fitted to the person's shirt outline
+short,04137_00,00960_00,global,0.729089,0.104179,3133,,
+short,04137_00,00960_00,piecewise,0.747487,0.074007,3163,0,keypoint targets only
+short,04137_00,00960_00,adaptive,0.893983,0.034273,1482,1,fitted to the person's shirt outline
+short,04339_00,00961_00,global,0.86249,0.078717,1441,,
+short,04339_00,00961_00,piecewise,0.82805,0.0977,2069,0,keypoint targets only
+short,04339_00,00961_00,adaptive,0.863934,0.122049,1809,1,fitted to the person's shirt outline
+short,04518_00,01066_00,global,0.70834,0.087686,1696,,
+short,04518_00,01066_00,piecewise,0.693244,0.113033,1710,0,keypoint targets only
+short,04518_00,01066_00,adaptive,0.876366,0.027699,1718,1,fitted to the person's shirt outline
+short,04637_00,01229_00,global,0.779533,0.080073,2538,,
+short,04637_00,01229_00,piecewise,0.669978,0.125217,1898,0,keypoint targets only
+short,04637_00,01229_00,adaptive,0.869941,0.047485,1004,1,fitted to the person's shirt outline
+short,04825_00,01382_00,global,0.811642,0.149096,629,,
+short,04825_00,01382_00,piecewise,0.724492,0.212157,509,0,keypoint targets only
+short,04825_00,01382_00,adaptive,0.813311,0.18438,348,1,fitted to the person's shirt outline
+short,05066_00,01439_00,global,0.88801,0.080621,342,,
+short,05066_00,01439_00,piecewise,0.828316,0.121579,0,0,keypoint targets only
+short,05066_00,01439_00,adaptive,0.936945,0.059094,427,1,fitted to the person's shirt outline
+short,05242_00,01780_00,global,0.571875,0.176524,246,,
+short,05242_00,01780_00,piecewise,0.661642,0.059727,474,0,keypoint targets only
+short,05242_00,01780_00,adaptive,0.759161,0.021361,288,1,fitted to the person's shirt outline
+short,05498_00,01967_00,global,0.727394,0.174527,827,,
+short,05498_00,01967_00,piecewise,0.701522,0.194917,807,0,keypoint targets only
+short,05498_00,01967_00,adaptive,0.928683,0.069447,187,1,fitted to the person's shirt outline
+short,05627_00,02094_00,global,0.565551,0.094571,575,,
+short,05627_00,02094_00,piecewise,0.578106,0.074867,684,0,keypoint targets only
+short,05627_00,02094_00,adaptive,0.677003,0.016565,150,1,fitted to the person's shirt outline
+short,05876_00,02142_00,global,0.684365,0.041396,3704,,
+short,05876_00,02142_00,piecewise,0.683631,0.04168,3028,0,keypoint targets only
+short,05876_00,02142_00,adaptive,0.820008,0.055191,1710,1,fitted to the person's shirt outline
+short,05995_00,02307_00,global,0.679282,0.095145,708,,
+short,05995_00,02307_00,piecewise,0.728012,0.049966,460,0,keypoint targets only
+short,05995_00,02307_00,adaptive,0.805828,0.020665,564,1,fitted to the person's shirt outline
+short,06150_00,02311_00,global,0.601678,0.02986,5177,,
+short,06150_00,02311_00,piecewise,0.616982,0.02785,4547,0,keypoint targets only
+short,06150_00,02311_00,adaptive,0.746775,0.034531,3397,1,fitted to the person's shirt outline
+short,06345_00,02388_00,global,0.601229,0.147225,961,,
+short,06345_00,02388_00,piecewise,0.633749,0.105501,1549,0,keypoint targets only
+short,06345_00,02388_00,adaptive,0.814632,0.016156,1081,1,fitted to the person's shirt outline
+short,06470_00,02460_00,global,0.481552,0.085296,10987,,
+short,06470_00,02460_00,piecewise,0.50019,0.077144,11027,0,keypoint targets only
+short,06470_00,02460_00,adaptive,0.956238,0.024246,566,1,fitted to the person's shirt outline
+short,06677_00,02636_00,global,0.51646,0.131255,880,,
+short,06677_00,02636_00,piecewise,0.560106,0.127341,1192,0,keypoint targets only
+short,06677_00,02636_00,adaptive,0.667843,0.046755,384,1,fitted to the person's shirt outline
+short,06968_00,02726_00,global,0.717079,0.051389,1139,,
+short,06968_00,02726_00,piecewise,0.725178,0.051158,619,0,keypoint targets only
+short,06968_00,02726_00,adaptive,0.84615,0.016582,968,1,fitted to the person's shirt outline
+short,07156_00,02941_00,global,0.594719,0.181277,330,,
+short,07156_00,02941_00,piecewise,0.685555,0.060027,404,0,keypoint targets only
+short,07156_00,02941_00,adaptive,0.791082,0.01533,687,1,fitted to the person's shirt outline
+short,07235_00,00013_00,global,0.579324,0.069174,1193,,
+short,07235_00,00013_00,piecewise,0.580275,0.068664,1213,0,keypoint targets only
+short,07235_00,00013_00,adaptive,0.580275,0.068664,1213,0,outline fit failed (no shirt outline near sleeve_out_l); used keypoint targets
+short,07416_00,00017_00,global,0.597067,0.10895,1614,,
+short,07416_00,00017_00,piecewise,0.594816,0.087638,1424,0,keypoint targets only
+short,07416_00,00017_00,adaptive,0.692829,0.022578,1296,1,fitted to the person's shirt outline
+short,07645_00,00055_00,global,0.593181,0.183264,1356,,
+short,07645_00,00055_00,piecewise,0.631539,0.152545,1473,0,keypoint targets only
+short,07645_00,00055_00,adaptive,0.789034,0.022844,2069,1,fitted to the person's shirt outline
+short,07814_00,00057_00,global,0.785678,0.035155,4278,,
+short,07814_00,00057_00,piecewise,0.689446,0.060866,4187,0,keypoint targets only
+short,07814_00,00057_00,adaptive,0.896498,0.023511,2064,1,fitted to the person's shirt outline
+short,07917_00,00067_00,global,0.837009,0.11931,1080,,
+short,07917_00,00067_00,piecewise,0.7934,0.137525,1090,0,keypoint targets only
+short,07917_00,00067_00,adaptive,0.854739,0.141604,551,1,fitted to the person's shirt outline
+short,08110_00,00071_00,global,0.60678,0.053748,1418,,
+short,08110_00,00071_00,piecewise,0.644195,0.020783,1610,0,keypoint targets only
+short,08110_00,00071_00,adaptive,0.692913,0.025445,1416,1,fitted to the person's shirt outline
+short,08256_00,00121_00,global,0.881737,0.054754,904,,
+short,08256_00,00121_00,piecewise,0.803566,0.079742,508,0,keypoint targets only
+short,08256_00,00121_00,adaptive,0.935948,0.022501,599,1,fitted to the person's shirt outline
+short,08494_00,00126_00,global,0.693463,0.069132,617,,
+short,08494_00,00126_00,piecewise,0.696051,0.045378,604,0,keypoint targets only
+short,08494_00,00126_00,adaptive,0.773111,0.018034,517,1,fitted to the person's shirt outline
+short,08735_00,00127_00,global,0.667,0.032217,1091,,
+short,08735_00,00127_00,piecewise,0.665703,0.040889,829,0,keypoint targets only
+short,08735_00,00127_00,adaptive,0.736144,0.020525,764,1,fitted to the person's shirt outline
+short,08900_00,00176_00,global,0.669941,0.103984,173,,
+short,08900_00,00176_00,piecewise,0.660244,0.097013,49,0,keypoint targets only
+short,08900_00,00176_00,adaptive,0.77383,0.011867,837,1,fitted to the person's shirt outline
+short,09133_00,00190_00,global,0.784431,0.091248,2151,,
+short,09133_00,00190_00,piecewise,0.760816,0.082475,864,0,keypoint targets only
+short,09133_00,00190_00,adaptive,0.921428,0.024671,948,1,fitted to the person's shirt outline
+short,09335_00,00259_00,global,0.826568,0.106116,2555,,
+short,09335_00,00259_00,piecewise,0.792871,0.116075,3123,0,keypoint targets only
+short,09335_00,00259_00,adaptive,0.792871,0.116075,3123,0,outline fit failed (landmarks out of order along the garment outline); used keypoint targets
+short,09520_00,00260_00,global,0.639693,0.101083,382,,
+short,09520_00,00260_00,piecewise,0.684184,0.07423,209,0,keypoint targets only
+short,09520_00,00260_00,adaptive,0.79443,0.03004,454,1,fitted to the person's shirt outline
+short,09637_00,00440_00,global,0.859149,0.093616,207,,
+short,09637_00,00440_00,piecewise,0.820224,0.122926,237,0,keypoint targets only
+short,09637_00,00440_00,adaptive,0.915105,0.081991,330,1,fitted to the person's shirt outline
+short,09782_00,00502_00,global,0.785841,0.073156,1933,,
+short,09782_00,00502_00,piecewise,0.783079,0.072381,1436,0,keypoint targets only
+short,09782_00,00502_00,adaptive,0.910093,0.031344,1219,1,fitted to the person's shirt outline
+short,10078_00,00509_00,global,0.799997,0.127774,488,,
+short,10078_00,00509_00,piecewise,0.760724,0.160928,607,0,keypoint targets only
+short,10078_00,00509_00,adaptive,0.919696,0.073517,862,1,fitted to the person's shirt outline
+short,10311_00,00579_00,global,0.78325,0.089849,1059,,
+short,10311_00,00579_00,piecewise,0.76021,0.110415,887,0,keypoint targets only
+short,10311_00,00579_00,adaptive,0.958757,0.02768,1006,1,fitted to the person's shirt outline
+short,10494_00,00620_00,global,0.69145,0.094625,1800,,
+short,10494_00,00620_00,piecewise,0.690226,0.111556,2049,0,keypoint targets only
+short,10494_00,00620_00,adaptive,0.862083,0.025911,1362,1,fitted to the person's shirt outline
+short,10680_00,00641_00,global,0.736217,0.057217,3542,,
+short,10680_00,00641_00,piecewise,0.706097,0.075845,3675,0,keypoint targets only
+short,10680_00,00641_00,adaptive,0.870076,0.030534,3232,1,fitted to the person's shirt outline
+short,10778_00,00814_00,global,0.559029,0.11254,402,,
+short,10778_00,00814_00,piecewise,0.591447,0.076748,368,0,keypoint targets only
+short,10778_00,00814_00,adaptive,0.69979,0.037935,299,1,fitted to the person's shirt outline
+short,10996_00,00960_00,global,0.589355,0.101069,530,,
+short,10996_00,00960_00,piecewise,0.629196,0.046852,362,0,keypoint targets only
+short,10996_00,00960_00,adaptive,0.73828,0.015726,645,1,fitted to the person's shirt outline
+short,11329_00,00961_00,global,0.488623,0.167002,667,,
+short,11329_00,00961_00,piecewise,0.570279,0.083138,218,0,keypoint targets only
+short,11329_00,00961_00,adaptive,0.64008,0.028696,1008,1,fitted to the person's shirt outline
+short,11573_00,01066_00,global,0.80138,0.155949,515,,
+short,11573_00,01066_00,piecewise,0.758442,0.177858,326,0,keypoint targets only
+short,11573_00,01066_00,adaptive,0.844416,0.152533,449,1,fitted to the person's shirt outline
+short,11686_00,01229_00,global,0.754468,0.063694,627,,
+short,11686_00,01229_00,piecewise,0.709912,0.071616,562,0,keypoint targets only
+short,11686_00,01229_00,adaptive,0.809902,0.045788,455,1,fitted to the person's shirt outline
+short,11892_00,01382_00,global,0.757335,0.104201,121,,
+short,11892_00,01382_00,piecewise,0.707523,0.150023,321,0,keypoint targets only
+short,11892_00,01382_00,adaptive,0.932138,0.04205,57,1,fitted to the person's shirt outline
+short,12014_00,01439_00,global,0.8765,0.083713,48,,
+short,12014_00,01439_00,piecewise,0.815334,0.126657,56,0,keypoint targets only
+short,12014_00,01439_00,adaptive,0.909376,0.085131,235,1,fitted to the person's shirt outline
+short,12215_00,01780_00,global,0.557971,0.190125,49,,
+short,12215_00,01780_00,piecewise,0.649728,0.07069,146,0,keypoint targets only
+short,12215_00,01780_00,adaptive,0.737668,0.032807,198,1,fitted to the person's shirt outline
+short,12379_00,01967_00,global,0.660195,0.063875,762,,
+short,12379_00,01967_00,piecewise,0.672903,0.049085,638,0,keypoint targets only
+short,12379_00,01967_00,adaptive,0.744387,0.018915,1524,1,fitted to the person's shirt outline
+short,12562_00,02094_00,global,0.550195,0.077098,484,,
+short,12562_00,02094_00,piecewise,0.583329,0.048839,577,0,keypoint targets only
+short,12562_00,02094_00,adaptive,0.656937,0.017378,382,1,fitted to the person's shirt outline
+short,12948_00,02142_00,global,0.880268,0.087042,941,,
+short,12948_00,02142_00,piecewise,0.83846,0.103477,737,0,keypoint targets only
+short,12948_00,02142_00,adaptive,0.91658,0.074498,870,1,fitted to the person's shirt outline
+short,13260_00,02307_00,global,0.607324,0.134955,924,,
+short,13260_00,02307_00,piecewise,0.656083,0.085079,207,0,keypoint targets only
+short,13260_00,02307_00,adaptive,0.764766,0.031972,175,1,fitted to the person's shirt outline
+short,13418_00,02311_00,global,0.64346,0.024165,301,,
+short,13418_00,02311_00,piecewise,0.653438,0.020678,288,0,keypoint targets only
+short,13418_00,02311_00,adaptive,0.739226,0.021459,193,1,fitted to the person's shirt outline
+short,13643_00,02388_00,global,0.674248,0.191343,622,,
+short,13643_00,02388_00,piecewise,0.716429,0.150204,481,0,keypoint targets only
+short,13643_00,02388_00,adaptive,0.92013,0.024048,180,1,fitted to the person's shirt outline
+short,13811_00,02460_00,global,0.742728,0.121537,4789,,
+short,13811_00,02460_00,piecewise,0.721698,0.13203,4724,0,keypoint targets only
+short,13811_00,02460_00,adaptive,0.902574,0.012373,4960,1,fitted to the person's shirt outline
+short,14000_00,02636_00,global,0.571182,0.192378,167,,
+short,14000_00,02636_00,piecewise,0.640733,0.132943,1093,0,keypoint targets only
+short,14000_00,02636_00,adaptive,0.749598,0.023151,1280,1,fitted to the person's shirt outline
+short,14260_00,02726_00,global,0.534829,0.257582,325,,
+short,14260_00,02726_00,piecewise,0.573523,0.224949,34,0,keypoint targets only
+short,14260_00,02726_00,adaptive,0.752392,0.01645,450,1,fitted to the person's shirt outline
+short,14486_00,02941_00,global,0.645858,0.265441,1673,,
+short,14486_00,02941_00,piecewise,0.691664,0.204078,1834,0,keypoint targets only
+short,14486_00,02941_00,adaptive,0.942063,0.046322,466,1,fitted to the person's shirt outline
+short,14679_00,00013_00,global,0.64877,0.066015,1405,,
+short,14679_00,00013_00,piecewise,0.659162,0.059715,1402,0,keypoint targets only
+short,14679_00,00013_00,adaptive,0.829108,0.020727,1125,1,fitted to the person's shirt outline
+long,00006_00,00008_00,global,0.587787,0.219761,68,,
+long,00006_00,00008_00,piecewise,0.641874,0.154631,2,0,keypoint targets only
+long,00006_00,00008_00,adaptive,0.866133,0.09382,30,1,fitted to the person's shirt outline
+long,00084_00,00008_00,global,0.674629,0.171678,580,,
+long,00084_00,00008_00,piecewise,0.68867,0.118736,583,0,keypoint targets only
+long,00084_00,00008_00,adaptive,0.792148,0.018709,829,1,fitted to the person's shirt outline
+long,00158_00,00035_00,global,0.625341,0.218895,488,,
+long,00158_00,00035_00,piecewise,0.655923,0.125551,408,0,keypoint targets only
+long,00158_00,00035_00,adaptive,0.76658,0.078244,256,1,fitted to the person's shirt outline
+long,00460_00,00094_00,global,0.807344,0.105024,161,,
+long,00460_00,00094_00,piecewise,0.779041,0.112246,48,0,keypoint targets only
+long,00460_00,00094_00,adaptive,0.899724,0.098421,0,1,fitted to the person's shirt outline
+long,00740_00,00110_00,global,0.539204,0.405485,38,,
+long,00740_00,00110_00,piecewise,0.5634,0.361422,25,0,keypoint targets only
+long,00740_00,00110_00,adaptive,0.747993,0.037412,173,1,fitted to the person's shirt outline
+long,00877_00,00112_00,global,0.739851,0.213563,203,,
+long,00877_00,00112_00,piecewise,0.781185,0.160319,91,0,keypoint targets only
+long,00877_00,00112_00,adaptive,0.955309,0.013816,120,1,fitted to the person's shirt outline
+long,00955_00,00135_00,global,0.514981,0.34803,840,,
+long,00955_00,00135_00,piecewise,0.601078,0.209821,639,0,keypoint targets only
+long,00955_00,00135_00,adaptive,0.619282,0.208202,2483,1,fitted to the person's shirt outline
+long,01090_00,00145_00,global,0.592141,0.236903,0,,
+long,01090_00,00145_00,piecewise,0.622646,0.195406,0,0,keypoint targets only
+long,01090_00,00145_00,adaptive,0.718371,0.071141,242,1,fitted to the person's shirt outline
+long,01190_00,00151_00,global,0.632063,0.211025,0,,
+long,01190_00,00151_00,piecewise,0.683267,0.145963,0,0,keypoint targets only
+long,01190_00,00151_00,adaptive,0.683267,0.145963,0,0,outline fit failed (landmarks out of order along the garment outline); used keypoint targets
+long,01287_00,00158_00,global,0.582402,0.145334,21,,
+long,01287_00,00158_00,piecewise,0.592568,0.099941,7,0,keypoint targets only
+long,01287_00,00158_00,adaptive,0.592568,0.099941,7,0,outline fit failed (landmarks out of order along the garment outline); used keypoint targets
+long,01433_00,00645_00,global,0.757392,0.166709,141,,
+long,01433_00,00645_00,piecewise,0.722686,0.16868,68,0,keypoint targets only
+long,01433_00,00645_00,adaptive,0.722686,0.16868,68,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,01622_00,00740_00,global,0.746749,0.191829,2193,,
+long,01622_00,00740_00,piecewise,0.738634,0.095278,3115,0,keypoint targets only
+long,01622_00,00740_00,adaptive,0.792657,0.031924,2334,1,fitted to the person's shirt outline
+long,01832_00,00911_00,global,0.554628,0.204129,1642,,
+long,01832_00,00911_00,piecewise,0.556073,0.14919,1778,0,keypoint targets only
+long,01832_00,00911_00,adaptive,0.556073,0.14919,1778,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,02004_00,01140_00,global,0.620616,0.268721,386,,
+long,02004_00,01140_00,piecewise,0.609234,0.223289,418,0,keypoint targets only
+long,02004_00,01140_00,adaptive,0.897336,0.023374,27,1,fitted to the person's shirt outline
+long,02151_00,01287_00,global,0.698087,0.27558,0,,
+long,02151_00,01287_00,piecewise,0.722515,0.227964,0,0,keypoint targets only
+long,02151_00,01287_00,adaptive,0.722515,0.227964,0,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,02404_00,01341_00,global,0.556839,0.066501,50,,
+long,02404_00,01341_00,piecewise,0.552577,0.103754,42,0,keypoint targets only
+long,02404_00,01341_00,adaptive,0.715992,0.051603,26,1,fitted to the person's shirt outline
+long,02665_00,01399_00,global,0.577203,0.283981,22,,
+long,02665_00,01399_00,piecewise,0.612129,0.263459,26,0,keypoint targets only
+long,02665_00,01399_00,adaptive,0.841081,0.156192,17,1,fitted to the person's shirt outline
+long,02872_00,01483_00,global,0.529132,0.427981,296,,
+long,02872_00,01483_00,piecewise,0.721189,0.177639,367,0,keypoint targets only
+long,02872_00,01483_00,adaptive,0.901666,0.02044,309,1,fitted to the person's shirt outline
+long,03089_00,01622_00,global,0.479912,0.384052,0,,
+long,03089_00,01622_00,piecewise,0.464949,0.348227,172,0,keypoint targets only
+long,03089_00,01622_00,adaptive,0.794301,0.022697,10,1,fitted to the person's shirt outline
+long,03366_00,01624_00,global,0.692593,0.176824,0,,
+long,03366_00,01624_00,piecewise,0.663215,0.169342,0,0,keypoint targets only
+long,03366_00,01624_00,adaptive,0.789751,0.096709,0,1,fitted to the person's shirt outline
+long,03553_00,01839_00,global,0.680408,0.279701,52,,
+long,03553_00,01839_00,piecewise,0.813717,0.144464,236,0,keypoint targets only
+long,03553_00,01839_00,adaptive,0.819451,0.178044,401,1,fitted to the person's shirt outline
+long,04014_00,01861_00,global,0.4622,0.53253,372,,
+long,04014_00,01861_00,piecewise,0.716989,0.277857,729,0,keypoint targets only
+long,04014_00,01861_00,adaptive,0.716989,0.277857,729,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,04335_00,01872_00,global,0.472316,0.330298,20631,,
+long,04335_00,01872_00,piecewise,0.495014,0.262119,20706,0,keypoint targets only
+long,04335_00,01872_00,adaptive,0.756709,0.021212,26165,1,fitted to the person's shirt outline
+long,04562_00,02004_00,global,0.467609,0.530411,981,,
+long,04562_00,02004_00,piecewise,0.534932,0.46226,1214,0,keypoint targets only
+long,04562_00,02004_00,adaptive,0.738027,0.256798,1453,1,fitted to the person's shirt outline
+long,04672_00,02663_00,global,0.571365,0.385047,2426,,
+long,04672_00,02663_00,piecewise,0.599507,0.259429,2584,0,keypoint targets only
+long,04672_00,02663_00,adaptive,0.661041,0.138286,825,1,fitted to the person's shirt outline
+long,04931_00,02926_00,global,0.574456,0.296004,5729,,
+long,04931_00,02926_00,piecewise,0.581469,0.254083,5888,0,keypoint targets only
+long,04931_00,02926_00,adaptive,0.700024,0.038409,8006,1,fitted to the person's shirt outline
+long,05299_00,03033_00,global,0.497701,0.467058,334,,
+long,05299_00,03033_00,piecewise,0.570678,0.404844,347,0,keypoint targets only
+long,05299_00,03033_00,adaptive,0.925069,0.058001,631,1,fitted to the person's shirt outline
+long,05602_00,03089_00,global,0.570563,0.162069,4,,
+long,05602_00,03089_00,piecewise,0.506804,0.181403,9,0,keypoint targets only
+long,05602_00,03089_00,adaptive,0.662504,0.106035,0,1,fitted to the person's shirt outline
+long,06047_00,03366_00,global,0.75385,0.189644,436,,
+long,06047_00,03366_00,piecewise,0.7772,0.135542,241,0,keypoint targets only
+long,06047_00,03366_00,adaptive,0.907169,0.088289,954,1,fitted to the person's shirt outline
+long,06183_00,04630_00,global,0.578104,0.171729,128,,
+long,06183_00,04630_00,piecewise,0.566914,0.163137,0,0,keypoint targets only
+long,06183_00,04630_00,adaptive,0.767334,0.05537,25,1,fitted to the person's shirt outline
+long,06466_00,04908_00,global,0.602134,0.27361,181,,
+long,06466_00,04908_00,piecewise,0.571742,0.27142,64,0,keypoint targets only
+long,06466_00,04908_00,adaptive,0.788021,0.071206,20,1,fitted to the person's shirt outline
+long,06744_00,04944_00,global,0.643901,0.127507,287,,
+long,06744_00,04944_00,piecewise,0.613553,0.136768,14,0,keypoint targets only
+long,06744_00,04944_00,adaptive,0.691778,0.100702,339,1,fitted to the person's shirt outline
+long,06860_00,05602_00,global,0.463053,0.497588,0,,
+long,06860_00,05602_00,piecewise,0.487318,0.411185,530,0,keypoint targets only
+long,06860_00,05602_00,adaptive,0.842272,0.044775,876,1,fitted to the person's shirt outline
+long,06919_00,05966_00,global,0.629208,0.243913,202,,
+long,06919_00,05966_00,piecewise,0.658618,0.206412,85,0,keypoint targets only
+long,06919_00,05966_00,adaptive,0.790328,0.070583,193,1,fitted to the person's shirt outline
+long,07050_00,06054_00,global,0.66952,0.225037,483,,
+long,07050_00,06054_00,piecewise,0.655032,0.216514,452,0,keypoint targets only
+long,07050_00,06054_00,adaptive,0.655032,0.216514,452,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,07272_00,00006_00,global,0.560163,0.403213,87,,
+long,07272_00,00006_00,piecewise,0.611686,0.25677,0,0,keypoint targets only
+long,07272_00,00006_00,adaptive,0.611686,0.25677,0,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,07521_00,00008_00,global,0.442867,0.551368,955,,
+long,07521_00,00008_00,piecewise,0.579096,0.414511,207,0,keypoint targets only
+long,07521_00,00008_00,adaptive,0.579096,0.414511,207,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,07581_00,00035_00,global,0.659898,0.216658,1520,,
+long,07581_00,00035_00,piecewise,0.643422,0.184437,1662,0,keypoint targets only
+long,07581_00,00035_00,adaptive,0.798581,0.035197,2508,1,fitted to the person's shirt outline
+long,07782_00,00094_00,global,0.543528,0.252757,2408,,
+long,07782_00,00094_00,piecewise,0.526656,0.201495,1792,0,keypoint targets only
+long,07782_00,00094_00,adaptive,0.713131,0.031009,3987,1,fitted to the person's shirt outline
+long,07977_00,00110_00,global,0.857066,0.102143,319,,
+long,07977_00,00110_00,piecewise,0.789331,0.099603,64,0,keypoint targets only
+long,07977_00,00110_00,adaptive,0.917038,0.03869,283,1,fitted to the person's shirt outline
+long,08071_00,00112_00,global,0.604647,0.159598,209,,
+long,08071_00,00112_00,piecewise,0.577863,0.137976,62,0,keypoint targets only
+long,08071_00,00112_00,adaptive,0.722633,0.087265,49,1,fitted to the person's shirt outline
+long,08232_00,00135_00,global,0.694333,0.16991,546,,
+long,08232_00,00135_00,piecewise,0.654745,0.133156,205,0,keypoint targets only
+long,08232_00,00135_00,adaptive,0.723329,0.051558,256,1,fitted to the person's shirt outline
+long,08316_00,00145_00,global,0.531063,0.144686,14,,
+long,08316_00,00145_00,piecewise,0.553671,0.138013,12,0,keypoint targets only
+long,08316_00,00145_00,adaptive,0.595695,0.069846,2,1,fitted to the person's shirt outline
+long,08674_00,00151_00,global,0.663777,0.219124,303,,
+long,08674_00,00151_00,piecewise,0.710928,0.18963,356,0,keypoint targets only
+long,08674_00,00151_00,adaptive,0.710928,0.18963,356,0,outline fit failed (landmarks out of order along the garment outline); used keypoint targets
+long,08845_00,00158_00,global,0.564971,0.236564,353,,
+long,08845_00,00158_00,piecewise,0.545227,0.135905,193,0,keypoint targets only
+long,08845_00,00158_00,adaptive,0.545227,0.135905,193,0,outline fit failed (landmarks out of order along the garment outline); used keypoint targets
+long,08973_00,00645_00,global,0.528363,0.242594,245,,
+long,08973_00,00645_00,piecewise,0.629614,0.103971,271,0,keypoint targets only
+long,08973_00,00645_00,adaptive,0.629614,0.103971,271,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,09204_00,00740_00,global,0.667901,0.275917,71,,
+long,09204_00,00740_00,piecewise,0.722644,0.169157,2,0,keypoint targets only
+long,09204_00,00740_00,adaptive,0.935608,0.060471,42,1,fitted to the person's shirt outline
+long,09396_00,00911_00,global,0.581352,0.175429,1754,,
+long,09396_00,00911_00,piecewise,0.565493,0.14772,2201,0,keypoint targets only
+long,09396_00,00911_00,adaptive,0.671558,0.097998,3061,1,fitted to the person's shirt outline
+long,09566_00,01140_00,global,0.651542,0.218753,906,,
+long,09566_00,01140_00,piecewise,0.62813,0.211003,572,0,keypoint targets only
+long,09566_00,01140_00,adaptive,0.844719,0.032437,565,1,fitted to the person's shirt outline
+long,09824_00,01287_00,global,0.732175,0.209474,694,,
+long,09824_00,01287_00,piecewise,0.692091,0.220794,595,0,keypoint targets only
+long,09824_00,01287_00,adaptive,0.850863,0.142558,663,1,fitted to the person's shirt outline
+long,09987_00,01341_00,global,0.646373,0.145178,209,,
+long,09987_00,01341_00,piecewise,0.694401,0.081895,334,0,keypoint targets only
+long,09987_00,01341_00,adaptive,0.694401,0.081895,334,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,10062_00,01399_00,global,0.749239,0.225985,791,,
+long,10062_00,01399_00,piecewise,0.760059,0.189007,557,0,keypoint targets only
+long,10062_00,01399_00,adaptive,0.834469,0.140943,736,1,fitted to the person's shirt outline
+long,10256_00,01483_00,global,0.7027,0.226879,394,,
+long,10256_00,01483_00,piecewise,0.655484,0.178845,510,0,keypoint targets only
+long,10256_00,01483_00,adaptive,0.858369,0.024084,116,1,fitted to the person's shirt outline
+long,10462_00,01622_00,global,0.704489,0.214193,0,,
+long,10462_00,01622_00,piecewise,0.733632,0.178454,15,0,keypoint targets only
+long,10462_00,01622_00,adaptive,0.890941,0.079347,47,1,fitted to the person's shirt outline
+long,10686_00,01624_00,global,0.680742,0.25381,89,,
+long,10686_00,01624_00,piecewise,0.657347,0.247068,55,0,keypoint targets only
+long,10686_00,01624_00,adaptive,0.657347,0.247068,55,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,10738_00,01839_00,global,0.636237,0.170902,677,,
+long,10738_00,01839_00,piecewise,0.586007,0.162041,284,0,keypoint targets only
+long,10738_00,01839_00,adaptive,0.724876,0.067516,52,1,fitted to the person's shirt outline
+long,11078_00,01861_00,global,0.35925,0.614148,0,,
+long,11078_00,01861_00,piecewise,0.610417,0.328256,243,0,keypoint targets only
+long,11078_00,01861_00,adaptive,0.794044,0.02472,461,1,fitted to the person's shirt outline
+long,11307_00,01872_00,global,0.613567,0.12509,261,,
+long,11307_00,01872_00,piecewise,0.547173,0.121697,177,0,keypoint targets only
+long,11307_00,01872_00,adaptive,0.683972,0.111816,287,1,fitted to the person's shirt outline
+long,11450_00,02004_00,global,0.73729,0.245025,232,,
+long,11450_00,02004_00,piecewise,0.825576,0.135205,65,0,keypoint targets only
+long,11450_00,02004_00,adaptive,0.825576,0.135205,65,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,11660_00,02663_00,global,0.508848,0.444608,797,,
+long,11660_00,02663_00,piecewise,0.68146,0.219752,1176,0,keypoint targets only
+long,11660_00,02663_00,adaptive,0.68146,0.219752,1176,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
+long,11715_00,02926_00,global,0.728508,0.084612,148,,
+long,11715_00,02926_00,piecewise,0.622574,0.116555,7,0,keypoint targets only
+long,11715_00,02926_00,adaptive,0.784863,0.066706,14,1,fitted to the person's shirt outline
+long,11841_00,03033_00,global,0.784293,0.154214,0,,
+long,11841_00,03033_00,piecewise,0.756173,0.14421,12,0,keypoint targets only
+long,11841_00,03033_00,adaptive,0.935968,0.056793,7,1,fitted to the person's shirt outline
+long,11994_00,03089_00,global,0.651553,0.314187,66,,
+long,11994_00,03089_00,piecewise,0.649857,0.299991,56,0,keypoint targets only
+long,11994_00,03089_00,adaptive,0.794898,0.021973,526,1,fitted to the person's shirt outline
+long,12159_00,03366_00,global,0.803514,0.13786,104,,
+long,12159_00,03366_00,piecewise,0.760472,0.124429,1,0,keypoint targets only
+long,12159_00,03366_00,adaptive,0.923853,0.061593,6,1,fitted to the person's shirt outline
+long,12233_00,04630_00,global,0.515889,0.161509,7499,,
+long,12233_00,04630_00,piecewise,0.495851,0.161696,7567,0,keypoint targets only
+long,12233_00,04630_00,adaptive,0.648048,0.091047,4806,1,fitted to the person's shirt outline
+long,12615_00,04908_00,global,0.734287,0.240866,0,,
+long,12615_00,04908_00,piecewise,0.73905,0.225306,0,0,keypoint targets only
+long,12615_00,04908_00,adaptive,0.823152,0.157035,96,1,fitted to the person's shirt outline
+long,12653_00,04944_00,global,0.650804,0.30545,1253,,
+long,12653_00,04944_00,piecewise,0.652932,0.294837,1302,0,keypoint targets only
+long,12653_00,04944_00,adaptive,0.804792,0.191246,967,1,fitted to the person's shirt outline
+long,12875_00,05602_00,global,0.613894,0.290835,710,,
+long,12875_00,05602_00,piecewise,0.602777,0.206586,699,0,keypoint targets only
+long,12875_00,05602_00,adaptive,0.755896,0.041135,852,1,fitted to the person's shirt outline
+long,13105_00,05966_00,global,0.50744,0.301666,141,,
+long,13105_00,05966_00,piecewise,0.51725,0.273008,0,0,keypoint targets only
+long,13105_00,05966_00,adaptive,0.744352,0.0516,105,1,fitted to the person's shirt outline
+long,13306_00,06054_00,global,0.737667,0.125991,154,,
+long,13306_00,06054_00,piecewise,0.718023,0.107423,91,0,keypoint targets only
+long,13306_00,06054_00,adaptive,0.795556,0.037156,14,1,fitted to the person's shirt outline
+long,13681_00,00006_00,global,0.544332,0.372019,0,,
+long,13681_00,00006_00,piecewise,0.508418,0.286892,25,0,keypoint targets only
+long,13681_00,00006_00,adaptive,0.745738,0.020844,273,1,fitted to the person's shirt outline
+long,14041_00,00008_00,global,0.59186,0.182126,191,,
+long,14041_00,00008_00,piecewise,0.568817,0.16138,213,0,keypoint targets only
+long,14041_00,00008_00,adaptive,0.77389,0.029161,415,1,fitted to the person's shirt outline
+long,14212_00,00035_00,global,0.598283,0.236692,120,,
+long,14212_00,00035_00,piecewise,0.616957,0.194822,0,0,keypoint targets only
+long,14212_00,00035_00,adaptive,0.77397,0.099299,95,1,fitted to the person's shirt outline
+long,14439_00,00094_00,global,0.635767,0.187562,0,,
+long,14439_00,00094_00,piecewise,0.630057,0.174496,9,0,keypoint targets only
+long,14439_00,00094_00,adaptive,0.746813,0.080012,233,1,fitted to the person's shirt outline
+long,14612_00,00110_00,global,0.554984,0.194619,0,,
+long,14612_00,00110_00,piecewise,0.596276,0.109766,0,0,keypoint targets only
+long,14612_00,00110_00,adaptive,0.596276,0.109766,0,0,outline fit failed (landmarks out of order along the person outline); used keypoint targets
